@@ -1,0 +1,7 @@
+node_modules
+dist
+# Her ligger din Google-nøgle. Den må aldrig på GitHub.
+.env
+.env.*
+!.env.example
+.DS_Store
